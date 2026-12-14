@@ -1,0 +1,40 @@
+{
+  "theme": "aurora",
+  "hero": {
+    "title": "repo-glowup",
+    "tagline": "Animated README graphics from your project facts",
+    "chips": [
+      "Plain SVG",
+      "No dependencies",
+      "No network",
+      "MIT"
+    ]
+  },
+  "terminal": {
+    "title": "repo-glowup",
+    "lines": [
+      "$ node glow.js glow.json --out assets",
+      "wrote assets/glow-hero.svg",
+      "wrote assets/glow-terminal.svg",
+      "wrote assets/glow-steps.svg"
+    ]
+  },
+  "steps": [
+    {
+      "title": "Read",
+      "text": "Claude reads your project"
+    },
+    {
+      "title": "Describe",
+      "text": "Facts go into one small JSON file"
+    },
+    {
+      "title": "Draw",
+      "text": "A script draws the SVG files"
+    },
+    {
+      "title": "Look",
+      "text": "Text that does not fit is refused"
+    }
+  ]
+}

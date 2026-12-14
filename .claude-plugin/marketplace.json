@@ -1,0 +1,1 @@
+{ "name": "repo-glowup", "description": "Animated README graphics, no design tool", "owner": { "name": "danielemartelli954-blip" }, "plugins": [ { "name": "repo-glowup", "source": "./", "description": "Animated README graphics drawn as plain SVG from your project facts" } ] }

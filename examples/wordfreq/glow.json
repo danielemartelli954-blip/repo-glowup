@@ -1,0 +1,18 @@
+{
+  "theme": "aurora",
+  "hero": {
+    "title": "wordfreq",
+    "tagline": "Count the most common words in a text file",
+    "chips": ["Node.js", "CLI", "MIT"]
+  },
+  "terminal": {
+    "title": "usage",
+    "lines": ["$ node index.js notes.txt 10"]
+  },
+  "steps": [
+    { "title": "Read", "text": "Load the text file" },
+    { "title": "Count", "text": "Lowercase words, a-z only" },
+    { "title": "Rank", "text": "Sort by frequency" },
+    { "title": "Print", "text": "Top N, default 5" }
+  ]
+}
